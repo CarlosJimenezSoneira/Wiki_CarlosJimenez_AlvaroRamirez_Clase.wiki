@@ -1,2 +1,12 @@
-**NFT's**
-![foto1](https://media.kasperskydaily.com/wp-content/uploads/sites/87/2021/09/23141434/nft-2.jpg)
+![header](http://www.juanalbertoart.com/sites/default/files/2021-04/nft%20header.jpg)
+
+# Que son los NFT?
+
+# El origen de los NFT
+
+# Como funcionan?
+
+# Ejemplos:
+
+
+
