@@ -1,4 +1,4 @@
-![header](http://www.juanalbertoart.com/sites/default/files/2021-04/nft%20header.jpg)
+## ![header](http://www.juanalbertoart.com/sites/default/files/2021-04/nft%20header.jpg)
 
 # Que son los NFT?
 * Un **NFT** es un **token no fungible** que existe en una red de **Blockchain**, es decir, son una clase especial de activos digitales que no se pueden intercambiar entre sí por el mismo valor o dividirse en valores más pequeños como la mayoría de las monedas. En resumen, son arte digital.
@@ -9,6 +9,7 @@
 # Como funcionan?
 * Es un nuevo **formato digital** que permite asociar a cualquier objeto virtual un *certificado digital*, basado en la tecnología Blockchain, que lo convierte en una *pieza única*. Por lo que si tu eres dueño de uno de ellos, puedes hacer lo que quieras con él, ya sea venderlo o simplemente exponerlo. 
 # Ejemplos:
-
+* ## CryptoPunks 
+![CryptoPunks](https://nftnow.com/wp-content/uploads/2021/09/CryptoPunks-Header-1-1200x346.png)
 
 
