@@ -1,7 +1,7 @@
 # Cryptopunks
 
-Cryptopunks es uno de los primeros NFT creados. Fue desarrollado por el estudio estadounidense [LarvlaLabs](https://www.larvalabs.com/cryptopunks).
-Actualmente lidera el ranking de los NFT más vendidos globalmente.
+* Cryptopunks es uno de los primeros NFT creados. Fue desarrollado por el estudio estadounidense [LarvlaLabs](https://www.larvalabs.com/cryptopunks).
+* Actualmente lidera el ranking de los NFT más vendidos globalmente.
 
 ## Ejemplo de un Cryptopunk
 Ficha | NFT
