@@ -10,7 +10,7 @@
 * Es un nuevo **formato digital** que permite asociar a cualquier objeto virtual un *certificado digital*, basado en la tecnología Blockchain, que lo convierte en una *pieza única*. Por lo que si tu eres dueño de uno de ellos, puedes hacer lo que quieras con él, ya sea venderlo o simplemente exponerlo. 
 # Ejemplos:
 * ## CryptoPunks 
-<img src="https://nftnow.com/wp-content/uploads/2021/09/CryptoPunks-Header-1-1200x346.png" width="120">
+    <img src="https://nftnow.com/wp-content/uploads/2021/09/CryptoPunks-Header-1-1200x346.png" width="420">
 
 
 
