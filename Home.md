@@ -11,7 +11,7 @@
 # Ejemplos:
 * ## [Cryptopunks](CryptoPunks) 
     <a href="Cryptopunks"><img src="https://nftnow.com/wp-content/uploads/2021/09/CryptoPunks-Header-1-1200x346.png" width="420"></a>
-* ## [BoredApeYachtClub](Bored Ape Yacht Club)
+* ## [Bored Ape Yacht Club](Bored%20Ape%20Yacht%20Club)
     <a href="Bored Ape Yacht Club"><img src="https://media.newyorker.com/photos/61016c1c7a2a603b3075c7b8/master/pass/chayka-boredapeclub.jpg" width="320"></a>
 
 
