@@ -7,7 +7,7 @@
 ## Ejemplo de un Bored Ape
 Ficha | NFT
 ------------ | -------------
-![Bored Ape](https://lh3.googleusercontent.com/cTjbCh9RsHXtaJiVO8XsAuW_ICPmprXQvhFsaLL4QUKF2vvm_C4NlucRqUxJ0lf3IoeOSUZvRkQCr2BwKiaLYk-xi4IsDXf8j9mj2w=w600) | Bored Ape #35
+![Bored Ape](https://github.com/CarlosJimenezSoneira/Wiki_CarlosJimenez_AlvaroRamirez_Clase/blob/main/Wiki%20Resources/ape1.jpg?raw=true) | Bored Ape #35
 Fecha de creación | 30/04/2021
 Owner | beaniemaxi
 Precio actual | 420,69 ETH
